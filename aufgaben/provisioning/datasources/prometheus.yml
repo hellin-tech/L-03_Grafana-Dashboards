@@ -1,0 +1,14 @@
+# Grafana Datasource Provisioning
+# TODO: Vervollstaendige die Prometheus-Datasource Konfiguration
+
+apiVersion: 1
+
+datasources:
+  - name: Prometheus
+    type: prometheus
+    access: proxy
+    # TODO: Setze die URL zum Prometheus-Server
+    # Hinweis: Nutze den Docker-Service-Namen
+    url: http://TODO:9090
+    isDefault: true
+    editable: false

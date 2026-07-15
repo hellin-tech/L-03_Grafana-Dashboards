@@ -1,0 +1,14 @@
+{
+  "name": "L-03 Grafana Dashboards und Alerting",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "echo 'Willkommen bei L-03: Grafana Dashboards und Alerting'",
+  "customizations": {
+    "vscode": {
+      "extensions": ["yzhang.markdown-all-in-one"]
+    }
+  },
+  "forwardPorts": [3000, 9090, 9100]
+}
