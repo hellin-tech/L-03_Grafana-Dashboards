@@ -1,14 +1,35 @@
 {
-  "name": "L-03 Grafana Dashboards und Alerting",
+  "name": "L-03 Grafana-Dashboards",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
-  },
-  "postCreateCommand": "echo 'Willkommen bei L-03: Grafana Dashboards und Alerting'",
-  "customizations": {
-    "vscode": {
-      "extensions": ["yzhang.markdown-all-in-one"]
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {
+      "version": "latest",
+      "moby": true
     }
   },
-  "forwardPorts": [3000, 9090, 9100]
+  "forwardPorts": [
+    3000,
+    9090,
+    9100
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Grafana",
+      "onAutoForward": "notify"
+    },
+    "9090": {
+      "label": "Prometheus"
+    },
+    "9100": {
+      "label": "Node Exporter"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker",
+        "redhat.vscode-yaml"
+      ]
+    }
+  }
 }

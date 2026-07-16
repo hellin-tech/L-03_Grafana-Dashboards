@@ -1,6 +1,6 @@
 # L-03: Grafana Dashboards und Alerting
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/hellin-tech/L-03_Grafana-Dashboards?quickstart=1)
 
 ## NovaTech Szenario
 
@@ -24,6 +24,6 @@ Lisa Bergmann fordert: "Rohe Metriken in Prometheus reichen nicht — wir brauch
 ```bash
 cd aufgaben
 docker compose up -d
-# Grafana: http://localhost:3000 (admin/novatech)
-# Prometheus: http://localhost:9090
+# Starte den Stack und oeffne anschliessend unten in VS Code den Bereich **Ports**. Klicke beim Port 3000 auf das Globus-Symbol, um Grafana zu oeffnen. (admin/novatech)
+# Oeffne unten in VS Code den Bereich **Ports** und klicke beim Port 9090 auf das Globus-Symbol, um Prometheus zu oeffnen.
 ```
